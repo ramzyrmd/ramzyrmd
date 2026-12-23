@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Muhammad Ramzy Ramadhani
 
-<!--
-**ramzyrmd/ramzyrmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BSc in Statistics (Distinction) graduate from **UNSW Sydney** & **Indonesia Maju** scholar, based in Bali, Indonesia.  
+I work with **Python, R, SQL, PostgreSQL, and Power BI** across statistical modelling, forecasting, and analytics engineering.
 
-Here are some ideas to get you started:
+- LinkedIn: https://linkedin.com/in/ramzyrmd
+- Email: ramzyramadhani@gmail.com
+- Portfolio: *Deploying on Vercel next*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Pinned Work
+- `myunsw-pg-auditor` — PostgreSQL degree-progression auditor & CLI reporting tools
+- `project-star-ml` — Model comparison & socioeconomic inference on 5,000+ student records
+- `optibook-trading-bot` — Hybrid market-making & risk-limit simulation architecture
