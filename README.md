@@ -5,7 +5,6 @@ I work with **Python, R, SQL, PostgreSQL, and Power BI** across statistical mode
 
 - LinkedIn: https://linkedin.com/in/ramzyrmd
 - Email: ramzyramadhani@gmail.com
-- Portfolio: *Deploying on Vercel next*
 
 ### Pinned Work
 - `myunsw-pg-auditor` — PostgreSQL degree-progression auditor & CLI reporting tools
