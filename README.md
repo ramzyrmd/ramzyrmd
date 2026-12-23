@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Ramzy Ramadhani
+# Hi, I'm Ramzy Ramadhani
 
 BSc in Statistics (Distinction) graduate from **UNSW Sydney** & **Indonesia Maju** scholar, based in Bali, Indonesia.  
 I work with **Python, R, SQL, PostgreSQL, and Power BI** across statistical modelling, forecasting, and analytics engineering.
